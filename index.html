@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weilin Li | Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <header>
+        <div class="wrapper">
+            <h1>Weilin Li</h1>
+            <p>Marketing Strategist &amp; Data Analyst | Fudan University | University of Toronto</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="https://www.linkedin.com/in/weilin-li-01b7193b9" target="_blank">LinkedIn</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <div class="wrapper">
+            <section class="draco-intro">
+                <div class="watermark">WEILIN</div>
+                <div class="draco-inner">
+                    <p class="greeting">Hi, I'm Weilin Li</p>
+                    
+                    <div class="intro-content">
+                        <div class="avatar-col">
+                            <img src="images/photo.jpg" alt="Weilin Li">
+                        </div>
+                        <!--Got inspiration from: https://github.com/afnizarnur/draco?tab=readme-ov-file-->
+                        <div class="text-col">
+                            <h1>
+                                I SPECIALIZE IN <br>
+                                <span id="typed"></span>
+                            </h1>
+                        </div>
+                    </div>
+
+                    <div class="bio-description">
+                        <p>
+                            A Master's student in International Journalism and Communication at Fudan University, currently on a CSC government-sponsored exchange program at the University of Toronto's Institute of Communication, Culture, Information and Technology (ICCIT). My academic background bridges data-driven marketing strategy, consumer insights, and digital media production.
+                        </p>
+                        <p>
+                            I specialize in translating behavioral and social data into actionable growth strategies. My professional experience spans user growth and advertising at Meshy AI, brand marketing and KOL campaign management at Chengdu SKP, and social listening and consulting analysis at Ipsos.
+                        </p>
+                        <p>
+                            <a href="https://www.linkedin.com/in/weilin-li-01b7193b9" target="_blank" class="social-link">Connect on LinkedIn</a>
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="highlights">
+                <h2>Know More About Me</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="images/1.jpg" alt="Portfolio preview" class="card-img">
+                        <span class="card-tag">Portfolio</span>
+                        <h3 class="card-title">Featured Projects</h3>
+                        <p class="card-description">
+                            From a national prize-winning data journalism platform to Bayer's integrated marketing campaign.
+                        </p>
+                        <a href="portfolio.html" class="card-button">View Portfolio</a>
+                    </div>
+                    <div class="card">
+                        <img src="images/2.jpg" alt="Resume preview" class="card-img">
+                        <span class="card-tag">Resume</span>
+                        <h3 class="card-title">Experience &amp; Education</h3>
+                        <p class="card-description">
+                            Interned at a Sequoia-backed AI startup, a global market research consultancy, and a luxury retail brand.
+                        </p>
+                        <a href="resume.html" class="card-button">View Resume</a>
+                    </div>
+                    <div class="card">
+                        <img src="images/3.jpg" alt="Contact page preview" class="card-img">
+                        <span class="card-tag">Contact</span>
+                        <h3 class="card-title">Get in Touch</h3>
+                        <p class="card-description">
+                            Interested in collaborating or learning more about my work? I would love to connect. Please feel free to reach out!
+                        </p>
+                        <a href="contact.html" class="card-button">Contact Me</a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="wrapper">
+            <p>
+                &copy; 2026 Weilin Li &nbsp;|&nbsp;
+                <a href="mailto:liwl24@m.fudan.edu.cn">liwl24@m.fudan.edu.cn</a>
+                &nbsp;|&nbsp;
+                <a href="https://www.linkedin.com/in/weilin-li-01b7193b9" target="_blank">LinkedIn</a>
+            </p>
+        </div>
+    </footer>
+
+<!--This is also from the website to make the typing effect on the main page: https://github.com/afnizarnur/draco?tab=readme-ov-file-->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var typed = new Typed('#typed', {
+                strings: [
+                    "MARKETING", 
+                    "CONSUMER INSIGHTS", 
+                    "GROWTH STRATEGY"
+                ],
+                typeSpeed: 60,       
+                backSpeed: 40,       
+                backDelay: 1500,    
+                loop: true,         
+                cursorChar: '|'     
+            });
+        });
+    </script>
+
+</body>
+</html>
